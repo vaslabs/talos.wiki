@@ -1,0 +1,1 @@
+Go to [Talos docs](http://talos.vaslabs.org)
